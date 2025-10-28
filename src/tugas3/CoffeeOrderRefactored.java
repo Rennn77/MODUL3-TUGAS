@@ -84,9 +84,17 @@ class Order {
      * @return total harga (price * quantity)
      */
     public int calculateTotal() {
-        return coffee.getPrice() * quantity;
-    }
+        int total = coffee.getPrice() * quantity;
 
+        // 🆕 FITUR TAMBAHAN: Diskon 10% untuk pembelian di atas Rp50.000
+        if (total > 50000) {
+            int discount = (int) (total * 0.1);
+            total -= discount;
+            System.out.println("Diskon 10% diterapkan! Anda hemat Rp" + discount);
+        }
+
+        return total;
+    }
     /**
      * Menampilkan struk pemesanan kopi dan menghitung kembalian.
      *
