@@ -95,6 +95,7 @@ class Order {
 
         return total;
     }
+
     /**
      * Menampilkan struk pemesanan kopi dan menghitung kembalian.
      *
