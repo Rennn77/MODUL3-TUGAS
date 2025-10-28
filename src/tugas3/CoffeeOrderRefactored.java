@@ -91,6 +91,7 @@ class Order {
             int discount = (int) (total * 0.1);
             total -= discount;
             System.out.println("Diskon 10% diterapkan! Anda hemat Rp" + discount);
+            System.out.println("ren");
         }
 
         return total;
